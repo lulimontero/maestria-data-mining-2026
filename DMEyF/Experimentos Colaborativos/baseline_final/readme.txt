@@ -9,3 +9,6 @@ Para cada experimento se cambió:
 - La semilla primigenia
 - Nombre exp
 - Codigo del experimento en el notebook
+
+Resultados de las semillas para el baseline:
+https://drive.google.com/drive/folders/1fXVL6i-sc_MVT368yOVoBVvH7AaVoI5o 
