@@ -12,3 +12,6 @@ Para cada experimento se cambió:
 
 Resultados de las semillas para el baseline:
 https://drive.google.com/drive/folders/1fXVL6i-sc_MVT368yOVoBVvH7AaVoI5o 
+
+En "detalle" está el detalle de cada corrida para cada primigenia.
+En "notebooks and configs" está el notebook y la config de cada notebook para cada primigenia.
