@@ -2,6 +2,8 @@ exp_avg_historico: promedio histórico
 exp_ratio: valor_actual/promedio_historico
 exp_racha: racha de caída
 
+--------
+
 El nombre del archivo comienza con el nombre de la semilla
 Empieza con exp2 porque exp1 fue creado en el baseline_inicial
 
