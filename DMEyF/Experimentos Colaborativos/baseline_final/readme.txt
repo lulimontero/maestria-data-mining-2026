@@ -1,4 +1,5 @@
-En "detalle" está el detalle de cada corrida para cada primigenia, el detalle de cada salida.
+En "baseline" están los resultados del baseline para cada primigenia
+En "detalle" está el detalle de cada corrida de cada experimento para cada primigenia, el detalle de cada salida.
 En "notebooks and configs" está el notebook y la config de cada notebook para cada primigenia.
 
 ----
