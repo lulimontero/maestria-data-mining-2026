@@ -5,9 +5,8 @@ En "notebooks and configs" está el notebook y la config de cada notebook para c
 ----
 
 
-Estos archivos fueron creados utilizados el baseline inicial que se encuentra en:
+Estos archivos fueron creados utilizados la segunda versión del baseline que se encuentra en:
 https://github.com/germandasr/DMEyF_Exp_Colaborativos/blob/main/BF_nuevo.ipynb
-Esta fue la segunda versión del baseline final
 
 Con los parámetros:
 https://github.com/germandasr/DMEyF_Exp_Colaborativos/blob/main/config_nuevo.yaml
