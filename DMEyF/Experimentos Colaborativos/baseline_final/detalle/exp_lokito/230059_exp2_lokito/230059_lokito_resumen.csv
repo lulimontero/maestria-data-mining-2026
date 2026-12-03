@@ -1,0 +1,2 @@
+columnas,auc_validacion_baseline,auc_202106,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo
+767,0.953264915426171,0.929390664702462,3010,1333,0.0495485392402392,485471703.296703,11910
