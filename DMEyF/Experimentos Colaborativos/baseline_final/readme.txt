@@ -1,3 +1,9 @@
+En "detalle" está el detalle de cada corrida para cada primigenia, el detalle de cada salida.
+En "notebooks and configs" está el notebook y la config de cada notebook para cada primigenia.
+
+----
+
+
 Estos archivos fueron creados utilizados el baseline inicial que se encuentra en:
 https://github.com/germandasr/DMEyF_Exp_Colaborativos/blob/main/BF_nuevo.ipynb
 Esta fue la segunda versión del baseline final
@@ -12,6 +18,3 @@ Para cada experimento se cambió:
 
 Resultados de las semillas para el baseline:
 https://drive.google.com/drive/folders/1fXVL6i-sc_MVT368yOVoBVvH7AaVoI5o 
-
-En "detalle" está el detalle de cada corrida para cada primigenia, el detalle de cada salida.
-En "notebooks and configs" está el notebook y la config de cada notebook para cada primigenia.
