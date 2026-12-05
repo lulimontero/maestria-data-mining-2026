@@ -1,0 +1,24 @@
+fecha	memLibre	mensaje
+20261205.031302	221.3	Dataset lectura
+20261205.031311	221	Data Quality
+20261205.031311	221	Feature Engineering Historico START
+20261205.031426	212.1	Feature Engineering Historico END
+20261205.031717	196.5	Training meses
+20261205.031717	196.5	Hiperparametros fijos
+20261205.031717	196.5	Final Training semillas
+20261205.031717	196.5	Final Training START
+20261205.035613	195.1	Final Training  iter= 1
+20261205.043421	195.2	Final Training  iter= 2
+20261205.051236	195.1	Final Training  iter= 3
+20261205.055040	195.2	Final Training  iter= 4
+20261205.062850	195.1	Final Training  iter= 5
+20261205.070704	195.1	Final Training  iter= 6
+20261205.074547	194.8	Final Training  iter= 7
+20261205.082450	194.9	Final Training  iter= 8
+20261205.090359	195.3	Final Training  iter= 9
+20261205.094246	194.9	Final Training  iter= 10
+20261205.094247	194.9	Final Training END
+20261205.094248	194.9	Resumen por cortes de arboles
+20261205.094248	194.9	Final Training Resultados Reportar
+20261205.094248	194.9	Final Training Resultados Cortes
+20261205.094250	195	Fin
