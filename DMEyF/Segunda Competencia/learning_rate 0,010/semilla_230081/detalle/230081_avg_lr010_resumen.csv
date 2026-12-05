@@ -1,0 +1,2 @@
+variante,primigenia,columnas,auc_validacion_BO,auc_202106,learning_rate,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo
+AVG_LR010,230081,914,,0.930897926648975,0.01,1000,2048,0.0001,495932472.527473,11618
